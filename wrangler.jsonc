@@ -9,7 +9,7 @@
   "keep_vars": true,
   "observability": { "enabled": true },
   "d1_databases": [
-    { "binding": "db", "database_name": "flaremail-db" }
+    { "binding": "db", "database_name": "techmigos-mail-db " }
   ],
   "kv_namespaces": [
     { "binding": "kv" }
