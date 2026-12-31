@@ -2,7 +2,7 @@
   "$schema": "./apps/worker/node_modules/wrangler/config-schema.json",
   // Deploy to Cloudflare uses this root configuration. Keep the resource IDs
   // written into your own repository after installation when updating.
-  "name": "flaremail",
+  "name": "techmigos-mail",
   "main": "apps/worker/src/index.js",
   "compatibility_date": "2025-06-04",
   "compatibility_flags": ["nodejs_compat"],
